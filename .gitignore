@@ -1,0 +1,22 @@
+# 超大训练输出目录
+experiments/
+results/
+tb_logger/
+
+# 训练缓存、中间文件
+*.pyc
+__pycache__/
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.tar
+*.rar
+
+# 系统文件
+.DS_Store
+*.swp
+*.swo
+
+# 日志
+*.log
