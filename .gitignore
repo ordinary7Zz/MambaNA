@@ -1,22 +1,33 @@
-# 超大训练输出目录
+# 大型训练输出 / 结果目录
 experiments/
 results/
 tb_logger/
 
-# 训练缓存、中间文件
-*.pyc
+# 工具包 / 数据集 / 大文件目录
+MambaNA_utils/
+
+# Python 缓存
 __pycache__/
+*.pyc
+*.pyo
+
+# 模型权重 /  checkpoint
 *.pth
 *.pt
 *.ckpt
+*.bin
+*.pkl
+
+# 压缩包
 *.zip
 *.tar
 *.rar
-
-# 系统文件
-.DS_Store
-*.swp
-*.swo
+*.gz
 
 # 日志
 *.log
+
+# 系统临时文件
+.DS_Store
+*.swp
+*.swo
